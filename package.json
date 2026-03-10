@@ -1,0 +1,14 @@
+{
+  "name": "programming",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Small server project",
+  "main": "exp.js",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "install": "^0.13.0",
+    "pg": "^8.20.0"
+  }
+}
